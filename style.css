@@ -1,0 +1,36 @@
+body {
+  padding-left: 20%;
+  padding-right: 20%;
+  margin-top: 12px;
+  margin-bottom: 40px;
+  background-color: #9189bb;
+  
+}
+
+.even {
+  background-color: #bab9b9;
+  padding: 20px;
+  margin-bottom: 2px;
+}
+
+.odd {
+  background-color: #908e8e;
+  padding: 20px;
+  margin-bottom: 2px;
+}
+
+img {
+  width: 100%;
+}
+
+h1 {
+  font-family: Helvetica;
+  color: #FFF;
+  text-align: center;
+}
+
+h2 {
+  font-family: Helvetica;
+   color: #000;
+  text-align: center;
+}
